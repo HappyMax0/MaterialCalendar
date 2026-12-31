@@ -305,12 +305,21 @@ fun SettingsScreen(
                                         .clip(RoundedCornerShape(14.dp))
                                         .clickable { viewModel.setLanguage(lang) },
                                     shape = RoundedCornerShape(14.dp),
-                                    color = if (selected) MaterialTheme.colorScheme.primaryContainer else tokens.cardContainerElevated,
+                                    color = when {
+                                        !selected -> tokens.cardContainerElevated
+                                        tokens.isOneUi -> MaterialTheme.colorScheme.primaryContainer
+                                        else -> MaterialTheme.colorScheme.primary
+                                    },
                                 ) {
                                     Text(
                                         text = label,
                                         style = MaterialTheme.typography.labelMedium,
-                                        color = if (selected) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurface,
+                                        fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium,
+                                        color = when {
+                                            !selected -> MaterialTheme.colorScheme.onSurface
+                                            tokens.isOneUi -> MaterialTheme.colorScheme.onPrimaryContainer
+                                            else -> MaterialTheme.colorScheme.onPrimary
+                                        },
                                         modifier = Modifier.padding(horizontal = 12.dp, vertical = 7.dp),
                                     )
                                 }
@@ -415,12 +424,21 @@ fun SettingsScreen(
                                             .clip(RoundedCornerShape(14.dp))
                                             .clickable { viewModel.setHolidayRegion(reg) },
                                         shape = RoundedCornerShape(14.dp),
-                                        color = if (selected) MaterialTheme.colorScheme.primaryContainer else tokens.cardContainerElevated,
+                                        color = when {
+                                            !selected -> tokens.cardContainerElevated
+                                            tokens.isOneUi -> MaterialTheme.colorScheme.primaryContainer
+                                            else -> MaterialTheme.colorScheme.primary
+                                        },
                                     ) {
                                         Text(
                                             text = regionDisplayName(reg),
                                             style = MaterialTheme.typography.labelMedium,
-                                            color = if (selected) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurface,
+                                            fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium,
+                                            color = when {
+                                                !selected -> MaterialTheme.colorScheme.onSurface
+                                                tokens.isOneUi -> MaterialTheme.colorScheme.onPrimaryContainer
+                                                else -> MaterialTheme.colorScheme.onPrimary
+                                            },
                                             modifier = Modifier.padding(horizontal = 12.dp, vertical = 7.dp),
                                         )
                                     }

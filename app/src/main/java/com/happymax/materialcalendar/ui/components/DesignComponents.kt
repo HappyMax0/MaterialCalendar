@@ -21,6 +21,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material3.DatePicker
 import androidx.compose.material3.DatePickerDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -289,7 +290,7 @@ fun <T> AdaptiveSegmentedControl(
     val trackBg = if (tokens.isOneUi) {
         if (tokens.isDark) Color(0xFF1F1F24) else Color(0xFFE6E6EC)
     } else {
-        MaterialTheme.colorScheme.surfaceContainerHighest
+        MaterialTheme.colorScheme.surfaceContainerHigh
     }
 
     Surface(
@@ -308,7 +309,7 @@ fun <T> AdaptiveSegmentedControl(
                     targetValue = when {
                         !isSelected -> Color.Transparent
                         tokens.isOneUi -> tokens.cardContainer
-                        else -> MaterialTheme.colorScheme.secondaryContainer
+                        else -> MaterialTheme.colorScheme.primary
                     },
                     label = "segBg",
                 )
@@ -316,7 +317,7 @@ fun <T> AdaptiveSegmentedControl(
                     targetValue = when {
                         !isSelected -> MaterialTheme.colorScheme.onSurfaceVariant
                         tokens.isOneUi -> MaterialTheme.colorScheme.primary
-                        else -> MaterialTheme.colorScheme.onSecondaryContainer
+                        else -> MaterialTheme.colorScheme.onPrimary
                     },
                     label = "segFg",
                 )
@@ -369,15 +370,23 @@ fun AdaptiveSwitch(
             checked = checked,
             onCheckedChange = onCheckedChange,
             modifier = modifier,
-            thumbContent = if (checked) {
-                {
-                    Icon(
-                        imageVector = Icons.Rounded.Check,
-                        contentDescription = null,
-                        modifier = Modifier.size(16.dp),
-                    )
-                }
-            } else null,
+            colors = SwitchDefaults.colors(
+                checkedThumbColor = MaterialTheme.colorScheme.onPrimary,
+                checkedTrackColor = MaterialTheme.colorScheme.primary,
+                checkedBorderColor = MaterialTheme.colorScheme.primary,
+                checkedIconColor = MaterialTheme.colorScheme.primary,
+                uncheckedThumbColor = MaterialTheme.colorScheme.outline,
+                uncheckedTrackColor = MaterialTheme.colorScheme.surfaceContainerLowest,
+                uncheckedBorderColor = MaterialTheme.colorScheme.outline,
+                uncheckedIconColor = MaterialTheme.colorScheme.surfaceContainerLowest,
+            ),
+            thumbContent = {
+                Icon(
+                    imageVector = if (checked) Icons.Rounded.Check else Icons.Rounded.Close,
+                    contentDescription = null,
+                    modifier = Modifier.size(if (checked) 16.dp else 12.dp),
+                )
+            },
         )
     }
 }
