@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Almanac</string>
+
+    <!-- Navigation -->
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_almanac">Almanac</string>
+    <string name="nav_holidays">Holidays</string>
+    <string name="nav_toolbox">Tools</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Calendar Views -->
+    <string name="view_month">Month</string>
+    <string name="view_week">Week</string>
+    <string name="view_day">Day</string>
+    <string name="action_today">Today</string>
+    <string name="action_prev">Previous</string>
+    <string name="action_next">Next</string>
+    <string name="action_pick_date">Pick date</string>
+    <string name="action_confirm">OK</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_add">Add</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Weekdays -->
+    <string name="week_sun">Sun</string>
+    <string name="week_mon">Mon</string>
+    <string name="week_tue">Tue</string>
+    <string name="week_wed">Wed</string>
+    <string name="week_thu">Thu</string>
+    <string name="week_fri">Fri</string>
+    <string name="week_sat">Sat</string>
+    <string name="week_number_short">W%1$d</string>
+
+    <!-- Calendar & Almanac Badges -->
+    <string name="badge_holiday">Off</string>
+    <string name="badge_workday">Work</string>
+    <string name="holiday_day_off">Day off</string>
+    <string name="holiday_makeup_work">Makeup workday</string>
+    <string name="event_all_day">All day</string>
+    <string name="event_untitled">(No title)</string>
+    <string name="events_section_title">Schedule &amp; Holidays</string>
+    <string name="events_empty">No scheduled events</string>
+
+    <!-- Chinese Almanac -->
+    <string name="almanac_recommends">Auspicious (Yi)</string>
+    <string name="almanac_avoids">Avoid (Ji)</string>
+    <string name="almanac_recommends_short">Yi</string>
+    <string name="almanac_avoids_short">Ji</string>
+    <string name="almanac_good_gods">Auspicious Deities</string>
+    <string name="almanac_bad_gods">Inauspicious Deities</string>
+    <string name="almanac_pengzu">PengZu Taboo</string>
+    <string name="almanac_fetus_god">Fetus God</string>
+    <string name="almanac_five_elements">Five Elements (NaYin)</string>
+    <string name="almanac_nine_star">Day Nine Star</string>
+    <string name="almanac_duty">Twelve Officers</string>
+    <string name="almanac_twenty_eight_star">28 Mansions</string>
+    <string name="almanac_solar_term">Solar Term</string>
+    <string name="almanac_zodiac">Zodiac: %1$s</string>
+    <string name="almanac_none">None</string>
+
+    <!-- ROC Year -->
+    <string name="roc_year">ROC %1$d</string>
+    <string name="before_roc_year">Before ROC %1$d</string>
+    <string name="date_with_roc">%1$s (%2$s)</string>
+
+    <!-- Holidays & Solar Terms -->
+    <string name="holidays_tab_holidays">Public Holidays</string>
+    <string name="holidays_tab_solar_terms">24 Solar Terms</string>
+    <string name="holidays_year_picker">Year</string>
+    <string name="holidays_region">Region</string>
+    <string name="region_china">Mainland China</string>
+    <string name="region_hongkong">Hong Kong SAR</string>
+    <string name="region_macau">Macao SAR</string>
+    <string name="region_taiwan">Taiwan, Penghu, Kinmen &amp; Matsu</string>
+    <string name="holidays_off_days_label">Days off (%1$d)</string>
+    <string name="holidays_work_days_label">Makeup workdays (%1$d)</string>
+    <string name="holidays_countdown_future">In %1$d days</string>
+    <string name="holidays_countdown_today">Today</string>
+    <string name="holidays_countdown_past">%1$d days ago</string>
+    <string name="holidays_empty">No holiday data available for %1$d</string>
+    <string name="holidays_loading">Loading holiday schedule…</string>
+    <string name="solar_term_upcoming">Next</string>
+
+    <!-- Toolbox -->
+    <string name="toolbox_interval_title">Date Interval</string>
+    <string name="toolbox_interval_desc">Calculate days between two dates or offset a date</string>
+    <string name="toolbox_conversion_title">Lunar Converter</string>
+    <string name="toolbox_conversion_desc">Convert between Gregorian and Chinese Lunar dates</string>
+    <string name="interval_mode_between">Between Dates</string>
+    <string name="interval_mode_offset">Date Offset</string>
+    <string name="interval_start_date">Start Date</string>
+    <string name="interval_end_date">End Date</string>
+    <string name="interval_swap">Swap</string>
+    <string name="interval_days_unit">days</string>
+    <string name="interval_result_title">Difference</string>
+    <string name="interval_breakdown">%1$d weeks, %2$d days · %3$d weekdays</string>
+    <string name="interval_offset_base">Base Date</string>
+    <string name="interval_offset_days">Days (+/-)</string>
+    <string name="interval_offset_result">Target Date</string>
+    <string name="conversion_gregorian">Gregorian Date</string>
+    <string name="conversion_lunar">Lunar Date</string>
+    <string name="conversion_lunar_year">Lunar Year</string>
+    <string name="conversion_lunar_month">Lunar Month</string>
+    <string name="conversion_lunar_day">Lunar Day</string>
+    <string name="conversion_leap_month">Leap Month</string>
+    <string name="conversion_jump_calendar">Open in Calendar</string>
+    <string name="conversion_jump_almanac">Open in Almanac</string>
+
+    <!-- Settings -->
+    <string name="settings_section_design">Design System &amp; Theme</string>
+    <string name="settings_design_style">UI Design Language</string>
+    <string name="settings_design_style_desc">Switch between Google Material You and Samsung One UI</string>
+    <string name="theme_style_material_you">Material You</string>
+    <string name="theme_style_material_you_sub">Material 3 Expressive · Dynamic Color · Tonal Elevation</string>
+    <string name="theme_style_one_ui">Samsung One UI</string>
+    <string name="theme_style_one_ui_sub">One UI 8.5 · Viewing Area · Floating Pill · Focus Blocks</string>
+    <string name="settings_color_mode">Color Mode</string>
+    <string name="settings_color_mode_system">System</string>
+    <string name="settings_color_mode_light">Light</string>
+    <string name="settings_color_mode_dark">Dark</string>
+    <string name="settings_dynamic_color">Wallpaper Dynamic Color</string>
+    <string name="settings_dynamic_color_desc">Extract Material You palette from system wallpaper (Android 12+)</string>
+    <string name="settings_accent_palette">Accent Palette</string>
+    <string name="settings_language">Display Language</string>
+    <string name="settings_language_auto">Follow System</string>
+    <string name="settings_show_seconds">Show Clock Seconds</string>
+    <string name="settings_show_seconds_desc">Display seconds in the calendar live clock</string>
+
+    <string name="settings_section_calendar">Calendar</string>
+    <string name="settings_first_day">First Day of Week</string>
+    <string name="settings_first_day_desc">Choose whether the week starts on Sunday or Monday</string>
+    <string name="settings_first_day_sunday">Sunday</string>
+    <string name="settings_first_day_monday">Monday</string>
+    <string name="settings_show_week_no">Show Week Numbers</string>
+    <string name="settings_show_week_no_desc">Display week of year in month and week views</string>
+    <string name="settings_holiday_region">Holiday Region</string>
+    <string name="settings_holiday_region_desc">Public holidays and makeup workdays shown in calendar</string>
+
+    <string name="settings_section_sync">Calendars &amp; Sync</string>
+    <string name="settings_system_calendar">Device Calendars (Google / Samsung / Outlook)</string>
+    <string name="settings_system_calendar_desc_on">Synced %1$d events from device calendars</string>
+    <string name="settings_system_calendar_desc_off">Grant calendar permission to display your device schedules</string>
+    <string name="settings_grant_permission">Connect</string>
+    <string name="settings_sync_now">Sync Now</string>
+    <string name="settings_syncing">Syncing…</string>
+    <string name="settings_last_synced">Last synced: %1$s</string>
+    <string name="settings_ics_subscriptions">ICS Calendar Subscriptions</string>
+    <string name="settings_ics_add">Add Subscription</string>
+    <string name="settings_ics_name_hint">Calendar name (e.g. Work)</string>
+    <string name="settings_ics_url_hint">https://…/calendar.ics</string>
+    <string name="settings_ics_empty">No ICS subscriptions added</string>
+
+    <string name="settings_section_data">Data &amp; Cache</string>
+    <string name="settings_clear_cache">Refresh Holiday Cache</string>
+    <string name="settings_clear_cache_desc">Clear local holiday cache and re-download latest schedules</string>
+    <string name="settings_cache_cleared">Holiday cache refreshed</string>
+
+    <string name="settings_section_about">About</string>
+    <string name="settings_about_desc">Perpetual Calendar, Chinese Almanac &amp; Regional Holidays with Material You &amp; Samsung One UI themes, adapted for foldables.</string>
+    <string name="settings_foldable_status">Foldable Posture: %1$s</string>
+    <string name="posture_compact">Compact Screen</string>
+    <string name="posture_expanded">Unfolded Large Screen</string>
+    <string name="posture_book">Foldable Book Mode</string>
+    <string name="posture_tabletop">Foldable Flex / Tabletop Mode</string>
+</resources>

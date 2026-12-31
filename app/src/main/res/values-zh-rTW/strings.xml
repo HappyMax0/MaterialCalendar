@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">萬年曆</string>
+
+    <!-- Navigation -->
+    <string name="nav_calendar">日曆</string>
+    <string name="nav_almanac">老黃曆</string>
+    <string name="nav_holidays">假期</string>
+    <string name="nav_toolbox">工具</string>
+    <string name="nav_settings">設定</string>
+
+    <!-- Calendar Views -->
+    <string name="view_month">月</string>
+    <string name="view_week">週</string>
+    <string name="view_day">日</string>
+    <string name="action_today">今</string>
+    <string name="action_prev">上一項</string>
+    <string name="action_next">下一項</string>
+    <string name="action_pick_date">選取日期</string>
+    <string name="action_confirm">確定</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_reset">重設</string>
+    <string name="action_clear">清除</string>
+    <string name="action_add">新增</string>
+    <string name="action_delete">刪除</string>
+
+    <!-- Weekdays -->
+    <string name="week_sun">日</string>
+    <string name="week_mon">一</string>
+    <string name="week_tue">二</string>
+    <string name="week_wed">三</string>
+    <string name="week_thu">四</string>
+    <string name="week_fri">五</string>
+    <string name="week_sat">六</string>
+    <string name="week_number_short">%1$d週</string>
+
+    <!-- Calendar & Almanac Badges -->
+    <string name="badge_holiday">休</string>
+    <string name="badge_workday">班</string>
+    <string name="holiday_day_off">放假</string>
+    <string name="holiday_makeup_work">補班</string>
+    <string name="event_all_day">全天</string>
+    <string name="event_untitled">(無標題)</string>
+    <string name="events_section_title">行程與節假日</string>
+    <string name="events_empty">當天暫無行程安排</string>
+
+    <!-- Chinese Almanac -->
+    <string name="almanac_recommends">宜</string>
+    <string name="almanac_avoids">忌</string>
+    <string name="almanac_recommends_short">宜</string>
+    <string name="almanac_avoids_short">忌</string>
+    <string name="almanac_good_gods">吉神宜趨</string>
+    <string name="almanac_bad_gods">凶神宜忌</string>
+    <string name="almanac_pengzu">彭祖百忌</string>
+    <string name="almanac_fetus_god">今日胎神</string>
+    <string name="almanac_five_elements">五行納音</string>
+    <string name="almanac_nine_star">日九星</string>
+    <string name="almanac_duty">十二建星</string>
+    <string name="almanac_twenty_eight_star">二十八宿</string>
+    <string name="almanac_solar_term">節氣</string>
+    <string name="almanac_zodiac">屬%1$s</string>
+    <string name="almanac_none">無</string>
+
+    <!-- ROC Year -->
+    <string name="roc_year">民國 %1$d 年</string>
+    <string name="before_roc_year">民國前 %1$d 年</string>
+    <string name="date_with_roc">%1$s（%2$s）</string>
+
+    <!-- Holidays & Solar Terms -->
+    <string name="holidays_tab_holidays">節假日</string>
+    <string name="holidays_tab_solar_terms">二十四節氣</string>
+    <string name="holidays_year_picker">選取年份</string>
+    <string name="holidays_region">地區</string>
+    <string name="region_china">中國大陸</string>
+    <string name="region_hongkong">香港特別行政區</string>
+    <string name="region_macau">澳門特別行政區</string>
+    <string name="region_taiwan">台澎金馬</string>
+    <string name="holidays_off_days_label">放假（%1$d天）</string>
+    <string name="holidays_work_days_label">補班（%1$d天）</string>
+    <string name="holidays_countdown_future">還有 %1$d 天</string>
+    <string name="holidays_countdown_today">就是今天</string>
+    <string name="holidays_countdown_past">已過 %1$d 天</string>
+    <string name="holidays_empty">暫無 %1$d 年節假日資料</string>
+    <string name="holidays_loading">正在取得節假日資料…</string>
+    <string name="solar_term_upcoming">下個節氣</string>
+
+    <!-- Toolbox -->
+    <string name="toolbox_interval_title">相隔天數</string>
+    <string name="toolbox_interval_desc">計算兩個日期的間隔天數或推算前後日期</string>
+    <string name="toolbox_conversion_title">農曆轉換</string>
+    <string name="toolbox_conversion_desc">公曆與農曆日期雙向換算（支援閏月）</string>
+    <string name="interval_mode_between">日期間隔</string>
+    <string name="interval_mode_offset">日期推算</string>
+    <string name="interval_start_date">起始日期</string>
+    <string name="interval_end_date">目標日期</string>
+    <string name="interval_swap">互換</string>
+    <string name="interval_days_unit">天</string>
+    <string name="interval_result_title">相距</string>
+    <string name="interval_breakdown">共 %1$d 週零 %2$d 天 · 含 %3$d 個工作日</string>
+    <string name="interval_offset_base">基準日期</string>
+    <string name="interval_offset_days">增減天數（正數往後，負數往前）</string>
+    <string name="interval_offset_result">推算結果</string>
+    <string name="conversion_gregorian">公曆日期</string>
+    <string name="conversion_lunar">農曆日期</string>
+    <string name="conversion_lunar_year">農曆年</string>
+    <string name="conversion_lunar_month">農曆月</string>
+    <string name="conversion_lunar_day">農曆日</string>
+    <string name="conversion_leap_month">閏月</string>
+    <string name="conversion_jump_calendar">在日曆中檢視</string>
+    <string name="conversion_jump_almanac">檢視老黃曆</string>
+
+    <!-- Settings -->
+    <string name="settings_section_design">介面規範與主題</string>
+    <string name="settings_design_style">設計規範</string>
+    <string name="settings_design_style_desc">在 Material You 與三星 One UI 間自由切換</string>
+    <string name="theme_style_material_you">Material You</string>
+    <string name="theme_style_material_you_sub">Material 3 表現力 · 動態取色 · 色調層次</string>
+    <string name="theme_style_one_ui">三星 One UI</string>
+    <string name="theme_style_one_ui_sub">One UI 8.5 · 視覺/互動分區 · 懸浮膠囊 · 圓角區塊</string>
+    <string name="settings_color_mode">深淺主題</string>
+    <string name="settings_color_mode_system">跟隨系統</string>
+    <string name="settings_color_mode_light">淺色</string>
+    <string name="settings_color_mode_dark">深色</string>
+    <string name="settings_dynamic_color">桌布動態取色</string>
+    <string name="settings_dynamic_color_desc">從系統桌布擷取 Material You 配色（Android 12+）</string>
+    <string name="settings_accent_palette">主題色板</string>
+    <string name="settings_language">顯示語言</string>
+    <string name="settings_language_auto">跟隨系統</string>
+    <string name="settings_show_seconds">顯示時間秒數</string>
+    <string name="settings_show_seconds_desc">在日曆頂部即時時鐘中顯示秒數</string>
+
+    <string name="settings_section_calendar">日曆</string>
+    <string name="settings_first_day">週首日</string>
+    <string name="settings_first_day_desc">選擇一週的開始日</string>
+    <string name="settings_first_day_sunday">週日</string>
+    <string name="settings_first_day_monday">週一</string>
+    <string name="settings_show_week_no">顯示週數</string>
+    <string name="settings_show_week_no_desc">在月檢視與週檢視中顯示全年週序號</string>
+    <string name="settings_holiday_region">節假日地區</string>
+    <string name="settings_holiday_region_desc">日曆中顯示的法定節假日與調休所屬地區</string>
+
+    <string name="settings_section_sync">帳戶與行程同步</string>
+    <string name="settings_system_calendar">本機日曆（Google / 三星 / Outlook）</string>
+    <string name="settings_system_calendar_desc_on">已同步 %1$d 筆系統日曆行程</string>
+    <string name="settings_system_calendar_desc_off">授權讀取日曆權限即可同步本機已登入帳戶的行程</string>
+    <string name="settings_grant_permission">授權連線</string>
+    <string name="settings_sync_now">立即同步</string>
+    <string name="settings_syncing">正在同步…</string>
+    <string name="settings_last_synced">上次同步：%1$s</string>
+    <string name="settings_ics_subscriptions">ICS 日曆訂閱</string>
+    <string name="settings_ics_add">新增訂閱</string>
+    <string name="settings_ics_name_hint">日曆名稱（如：工作日曆）</string>
+    <string name="settings_ics_url_hint">https://…/calendar.ics</string>
+    <string name="settings_ics_empty">尚未新增 ICS 訂閱</string>
+
+    <string name="settings_section_data">資料與快取</string>
+    <string name="settings_clear_cache">重新整理節假日快取</string>
+    <string name="settings_clear_cache_desc">清除本機快取並重新下載最新節假日安排</string>
+    <string name="settings_cache_cleared">節假日快取已重新整理</string>
+
+    <string name="settings_section_about">關於</string>
+    <string name="settings_about_desc">參考 FluentCalendar 打造的 Android 萬年曆、老黃曆與節假日調休日曆，內建 Material You 與最新三星 One UI 雙設計主題，全面適配摺疊螢幕。</string>
+    <string name="settings_foldable_status">目前形態：%1$s</string>
+    <string name="posture_compact">常規/外螢幕單欄</string>
+    <string name="posture_expanded">展開大螢幕雙欄</string>
+    <string name="posture_book">摺疊螢幕書本半折模式</string>
+    <string name="posture_tabletop">摺疊螢幕懸停/立式互動模式</string>
+</resources>

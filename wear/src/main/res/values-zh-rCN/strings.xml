@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wear_app_name">万年历</string>
+    <string name="wear_page_calendar">日历</string>
+    <string name="wear_page_almanac">老黄历</string>
+    <string name="wear_page_holidays">假期</string>
+    <string name="wear_page_settings">设置</string>
+
+    <string name="wear_today">回到今天</string>
+    <string name="wear_prev_day">前一天</string>
+    <string name="wear_next_day">后一天</string>
+    <string name="wear_week_sun">日</string>
+    <string name="wear_week_mon">一</string>
+    <string name="wear_week_tue">二</string>
+    <string name="wear_week_wed">三</string>
+    <string name="wear_week_thu">四</string>
+    <string name="wear_week_fri">五</string>
+    <string name="wear_week_sat">六</string>
+
+    <string name="wear_badge_off">休</string>
+    <string name="wear_badge_work">班</string>
+    <string name="wear_day_off">放假</string>
+    <string name="wear_makeup_work">补班</string>
+
+    <string name="wear_yi">今日宜</string>
+    <string name="wear_ji">今日忌</string>
+    <string name="wear_yi_short">宜</string>
+    <string name="wear_ji_short">忌</string>
+    <string name="wear_good_gods">吉神宜趋</string>
+    <string name="wear_bad_gods">凶神宜忌</string>
+    <string name="wear_fetus_god">今日胎神</string>
+    <string name="wear_pengzu">彭祖百忌</string>
+    <string name="wear_five_elements">五行纳音</string>
+    <string name="wear_nine_star">日九星</string>
+    <string name="wear_duty">十二建星</string>
+    <string name="wear_solar_term">节气</string>
+    <string name="wear_zodiac">属%1$s</string>
+    <string name="wear_none">无</string>
+
+    <string name="wear_roc_year">民国 %1$d 年</string>
+    <string name="wear_before_roc_year">民国前 %1$d 年</string>
+
+    <string name="wear_region_china">中国大陆</string>
+    <string name="wear_region_hk">香港特区</string>
+    <string name="wear_region_mo">澳门特区</string>
+    <string name="wear_region_tw">台澎金马</string>
+    <string name="wear_holidays_days_off">放假 %1$d 天</string>
+    <string name="wear_holidays_makeup">补班 %1$d 天</string>
+    <string name="wear_countdown_future">还有 %1$d 天</string>
+    <string name="wear_countdown_today">就是今天</string>
+    <string name="wear_countdown_past">已过 %1$d 天</string>
+    <string name="wear_solar_terms_header">二十四节气</string>
+    <string name="wear_holidays_empty">暂无节假日数据</string>
+
+    <string name="wear_theme_style">手表主题规范</string>
+    <string name="wear_theme_material_you">Material You</string>
+    <string name="wear_theme_one_ui">One UI Watch</string>
+    <string name="wear_accent_palette">主题色板</string>
+    <string name="wear_holiday_region">节假日地区</string>
+    <string name="wear_start_monday">周一起始</string>
+    <string name="wear_start_sunday">周日开始</string>
+    <string name="wear_start_monday_short">周一开始</string>
+    <string name="wear_refresh_cache">刷新节假日缓存</string>
+
+    <!-- Wear OS 资讯方块 -->
+    <string name="wear_tile_almanac_label">今日黄历</string>
+    <string name="wear_tile_almanac_desc">一眼查看今日农历、干支生肖、节假日与宜忌</string>
+    <string name="wear_tile_holiday_label">假期倒计时</string>
+    <string name="wear_tile_holiday_desc">查看所选地区下个法定节假日倒计时与二十四节气</string>
+    <string name="wear_tile_open_calendar">打开日历</string>
+    <string name="wear_tile_open_holidays">查看假期</string>
+    <string name="wear_tile_next_term">下个节气 · %1$s %2$s</string>
+    <string name="wear_tile_days_left">还有 %1$d 天</string>
+    <string name="wear_tile_today_badge">就是今天</string>
+    <string name="wear_tile_no_upcoming">暂无即将到来的假期</string>
+</resources>

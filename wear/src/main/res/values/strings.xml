@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wear_app_name">Almanac</string>
+    <string name="wear_page_calendar">Calendar</string>
+    <string name="wear_page_almanac">Almanac</string>
+    <string name="wear_page_holidays">Holidays</string>
+    <string name="wear_page_settings">Settings</string>
+
+    <string name="wear_today">Today</string>
+    <string name="wear_prev_day">Prev</string>
+    <string name="wear_next_day">Next</string>
+    <string name="wear_week_sun">S</string>
+    <string name="wear_week_mon">M</string>
+    <string name="wear_week_tue">T</string>
+    <string name="wear_week_wed">W</string>
+    <string name="wear_week_thu">T</string>
+    <string name="wear_week_fri">F</string>
+    <string name="wear_week_sat">S</string>
+
+    <string name="wear_badge_off">Off</string>
+    <string name="wear_badge_work">Work</string>
+    <string name="wear_day_off">Day off</string>
+    <string name="wear_makeup_work">Makeup workday</string>
+
+    <string name="wear_yi">Auspicious (Yi)</string>
+    <string name="wear_ji">Avoid (Ji)</string>
+    <string name="wear_yi_short">Yi</string>
+    <string name="wear_ji_short">Ji</string>
+    <string name="wear_good_gods">Auspicious Deities</string>
+    <string name="wear_bad_gods">Inauspicious</string>
+    <string name="wear_fetus_god">Fetus God</string>
+    <string name="wear_pengzu">PengZu</string>
+    <string name="wear_five_elements">Five Elements</string>
+    <string name="wear_nine_star">Nine Star</string>
+    <string name="wear_duty">Duty</string>
+    <string name="wear_solar_term">Solar Term</string>
+    <string name="wear_zodiac">Zodiac: %1$s</string>
+    <string name="wear_none">None</string>
+
+    <string name="wear_roc_year">ROC %1$d</string>
+    <string name="wear_before_roc_year">Before ROC %1$d</string>
+
+    <string name="wear_region_china">Mainland China</string>
+    <string name="wear_region_hk">Hong Kong SAR</string>
+    <string name="wear_region_mo">Macao SAR</string>
+    <string name="wear_region_tw">Taiwan</string>
+    <string name="wear_holidays_days_off">%1$d days off</string>
+    <string name="wear_holidays_makeup">%1$d makeup</string>
+    <string name="wear_countdown_future">In %1$d d</string>
+    <string name="wear_countdown_today">Today</string>
+    <string name="wear_countdown_past">%1$d d ago</string>
+    <string name="wear_solar_terms_header">24 Solar Terms</string>
+    <string name="wear_holidays_empty">No holiday data</string>
+
+    <string name="wear_theme_style">Watch Theme</string>
+    <string name="wear_theme_material_you">Material You</string>
+    <string name="wear_theme_one_ui">One UI Watch</string>
+    <string name="wear_accent_palette">Accent Palette</string>
+    <string name="wear_holiday_region">Holiday Region</string>
+    <string name="wear_start_monday">Week Starts Mon</string>
+    <string name="wear_start_sunday">Sunday</string>
+    <string name="wear_start_monday_short">Monday</string>
+    <string name="wear_refresh_cache">Refresh Holidays</string>
+
+    <!-- Wear OS Tiles -->
+    <string name="wear_tile_almanac_label">Today &amp; Almanac</string>
+    <string name="wear_tile_almanac_desc">Lunar date, GanZhi, holiday badge and daily Yi/Ji at a glance</string>
+    <string name="wear_tile_holiday_label">Holiday Countdown</string>
+    <string name="wear_tile_holiday_desc">Countdown to next regional public holiday and 24 solar term</string>
+    <string name="wear_tile_open_calendar">Calendar</string>
+    <string name="wear_tile_open_holidays">Holidays</string>
+    <string name="wear_tile_next_term">Next: %1$s (%2$s)</string>
+    <string name="wear_tile_days_left">%1$d d</string>
+    <string name="wear_tile_today_badge">Today!</string>
+    <string name="wear_tile_no_upcoming">No upcoming holiday</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Round watch dark OLED canvas -->
+    <path android:fillColor="#000000" android:pathData="M100,0 A100,100 0 1,1 99.99,0 Z" />
+    <!-- Top title bar hint -->
+    <path android:fillColor="#AFC6FF" android:pathData="M72,22 h56 a4,4 0 0,1 0,8 h-56 a4,4 0 0,1 0,-8 z" />
+    <!-- Main Almanac card -->
+    <path android:fillColor="#1E222E" android:pathData="M24,42 h152 a18,18 0 0,1 18,18 v40 a18,18 0 0,1 -18,18 h-152 a18,18 0 0,1 -18,-18 v-40 a18,18 0 0,1 18,-18 z" />
+    <path android:fillColor="#AFC6FF" android:pathData="M56,58 h88 a6,6 0 0,1 0,12 h-88 a6,6 0 0,1 0,-12 z" />
+    <path android:fillColor="#B5BAC7" android:pathData="M48,82 h104 a4,4 0 0,1 0,8 h-104 a4,4 0 0,1 0,-8 z" />
+    <!-- Yi / Ji side-by-side cards -->
+    <path android:fillColor="#133621" android:pathData="M22,126 h72 a12,12 0 0,1 12,12 v14 a12,12 0 0,1 -12,12 h-72 a12,12 0 0,1 -12,-12 v-14 a12,12 0 0,1 12,-12 z" />
+    <path android:fillColor="#7BDC95" android:pathData="M30,141 h56 a4,4 0 0,1 0,8 h-56 a4,4 0 0,1 0,-8 z" />
+    <path android:fillColor="#4D1A18" android:pathData="M106,126 h72 a12,12 0 0,1 12,12 v14 a12,12 0 0,1 -12,12 h-72 a12,12 0 0,1 -12,-12 v-14 a12,12 0 0,1 12,-12 z" />
+    <path android:fillColor="#FFB4AB" android:pathData="M114,141 h56 a4,4 0 0,1 0,8 h-56 a4,4 0 0,1 0,-8 z" />
+    <!-- Bottom curved edge button -->
+    <path android:fillColor="#3E91FF" android:pathData="M56,172 h88 a12,12 0 0,1 0,22 h-88 a12,12 0 0,1 0,-22 z" />
+</vector>
