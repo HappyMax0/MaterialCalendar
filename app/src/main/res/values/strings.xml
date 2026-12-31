@@ -74,7 +74,7 @@
     <string name="region_china">Mainland China</string>
     <string name="region_hongkong">Hong Kong SAR</string>
     <string name="region_macau">Macao SAR</string>
-    <string name="region_taiwan">Taiwan, Penghu, Kinmen &amp; Matsu</string>
+    <string name="region_taiwan">Republic of China</string>
     <string name="holidays_off_days_label">Days off (%1$d)</string>
     <string name="holidays_work_days_label">Makeup workdays (%1$d)</string>
     <string name="holidays_countdown_future">In %1$d days</string>

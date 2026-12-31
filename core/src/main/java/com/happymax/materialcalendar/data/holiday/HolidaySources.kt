@@ -18,7 +18,7 @@ import java.time.format.DateTimeFormatter
 import java.util.concurrent.TimeUnit
 
 /**
- * Multi-region holiday sources ported directly from FluentCalendar:
+ * Multi-region holiday data sources:
  * - Mainland China: NateScarlet/holiday-cn (multi-CDN jsDelivr/fastly/gcore/raw race)
  * - Hong Kong SAR: Hong Kong Gov 1823 public holiday iCal
  * - Macao SAR: Macao Gov portal public holiday iCal
@@ -191,7 +191,7 @@ object HolidaySources {
         runCatching {
             val request = Request.Builder()
                 .url(url)
-                .header("User-Agent", "MaterialCalendar/1.0 (Android; ref FluentCalendar)")
+                .header("User-Agent", "MaterialCalendar/1.0 (Android)")
                 .get()
                 .build()
             httpClient.newCall(request).execute().use { response ->

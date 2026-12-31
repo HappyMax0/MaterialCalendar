@@ -689,7 +689,7 @@ fun SettingsScreen(
 
                 Spacer(modifier = Modifier.height(8.dp))
                 Text(
-                    text = "Ref: FluentCalendar · tyme4j · NateScarlet/holiday-cn · ruyut/TaiwanCalendar · HK 1823 · MO gov.mo",
+                    text = "Data & Libs: tyme4j · NateScarlet/holiday-cn · ruyut/TaiwanCalendar · HK 1823 · MO gov.mo",
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.78f),
                 )

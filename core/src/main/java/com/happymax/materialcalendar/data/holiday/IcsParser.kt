@@ -7,7 +7,7 @@ import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 
 /**
- * Lightweight RFC 5545 iCalendar (.ics) VEVENT parser ported from FluentCalendar,
+ * Lightweight RFC 5545 iCalendar (.ics) VEVENT parser,
  * extended with LOCATION and DESCRIPTION for user calendar subscriptions.
  */
 object IcsParser {

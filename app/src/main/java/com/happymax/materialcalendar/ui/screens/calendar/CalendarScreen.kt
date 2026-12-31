@@ -732,7 +732,7 @@ private fun DayCellItem(
 
 /**
  * Week View:
- * - Unfolded / Expanded / Book Posture: 7-column rich scrollable week board (inspired by FluentCalendar's WeekPage.xaml)
+ * - Unfolded / Expanded / Book Posture: 7-column rich scrollable week board
  * - Compact / Tabletop: 7-day strip + detailed ChineseAlmanacPanel below
  */
 @Composable

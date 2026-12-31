@@ -45,7 +45,7 @@ import com.happymax.materialcalendar.ui.theme.LocalDesignTokens
 import java.time.format.DateTimeFormatter
 
 /**
- * Rich Chinese Almanac & Daily Schedule detail panel (ported and enhanced from FluentCalendar's ChineseAlmanac.xaml).
+ * Rich Chinese Almanac & Daily Schedule detail panel.
  * Morphs cleanly between Material You tonal cards and Samsung One UI 26dp Focus Blocks.
  */
 @OptIn(ExperimentalLayoutApi::class)

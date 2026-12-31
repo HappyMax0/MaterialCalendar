@@ -74,7 +74,7 @@
     <string name="region_china">中國大陸</string>
     <string name="region_hongkong">香港特別行政區</string>
     <string name="region_macau">澳門特別行政區</string>
-    <string name="region_taiwan">台澎金馬</string>
+    <string name="region_taiwan">中華民國</string>
     <string name="holidays_off_days_label">放假（%1$d天）</string>
     <string name="holidays_work_days_label">補班（%1$d天）</string>
     <string name="holidays_countdown_future">還有 %1$d 天</string>
@@ -159,7 +159,7 @@
     <string name="settings_cache_cleared">節假日快取已重新整理</string>
 
     <string name="settings_section_about">關於</string>
-    <string name="settings_about_desc">參考 FluentCalendar 打造的 Android 萬年曆、老黃曆與節假日調休日曆，內建 Material You 與最新三星 One UI 雙設計主題，全面適配摺疊螢幕。</string>
+    <string name="settings_about_desc">支援萬年曆、老黃曆與法定節假日調休的 Android 日曆，內建 Material You 與最新三星 One UI 雙設計主題，全面適配摺疊螢幕。</string>
     <string name="settings_foldable_status">目前形態：%1$s</string>
     <string name="posture_compact">常規/外螢幕單欄</string>
     <string name="posture_expanded">展開大螢幕雙欄</string>

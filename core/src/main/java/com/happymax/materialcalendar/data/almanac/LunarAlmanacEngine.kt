@@ -70,7 +70,7 @@ object LunarAlmanacEngine {
     }
 
     /**
-     * Builds the 42-day (6x7) month grid matching FluentCalendar's layout.
+     * Builds the 42-day (6x7) month grid.
      */
     fun buildMonthGrid(
         yearMonth: YearMonth,

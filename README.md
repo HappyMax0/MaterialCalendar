@@ -1,6 +1,6 @@
 # MaterialCalendar (Android)
 
-参考 [FluentCalendar](https://github.com/HappyMax0/FluentCalendar) 实现的 Android 端万年历、老黄历、法定节假日调休与日程同步应用。内置 **Material You (Material 3 Expressive)** 与 **最新三星 One UI (One UI 8 / 8.5)** 双设计规范主题，并基于 Jetpack WindowManager 全面适配折叠屏。
+Android 端万年历、老黄历、法定节假日调休与日程同步应用。内置 **Material You (Material 3 Expressive)** 与 **最新三星 One UI (One UI 8 / 8.5)** 双设计规范主题，全面适配折叠屏与 Wear OS 手表。
 
 ## 核心功能
 
@@ -12,7 +12,7 @@
   - 公历/农历（含生肖、干支年柱/月柱/日柱）、星座、二十四节气、三伏/数九/梅雨。
   - 每日宜忌、吉神宜趋、凶神宜忌、今日胎神、彭祖百忌、五行纳音、日九星、十二建星、二十八宿。
 - **多地区法定节假日与二十四节气**
-  - 支持 **中国大陆**（`NateScarlet/holiday-cn` 多 CDN 竞速 + 2025–2027 离线兜底）、**香港特别行政区**（香港政府 1823 iCal）、**澳门特别行政区**（澳门特区政府 iCal）、**台澎金马**（`ruyut/TaiwanCalendar`，自动附带民国纪年徽章）。
+  - 支持 **中国大陆**（`NateScarlet/holiday-cn` 多 CDN 竞速 + 2025–2027 离线兜底）、**香港特别行政区**（香港政府 1823 iCal）、**澳门特别行政区**（澳门特区政府 iCal）、**中华民国**（`ruyut/TaiwanCalendar`，自动附带民国纪年徽章）。
   - 本地 7 天 JSON 缓存，节假日倒计时、放假/补班日期快捷跳转、全年二十四节气四季卡片。
 - **实用工具箱**
   - **相隔天数 / 日期推算**：实时计算两日期间隔天数、周数与工作日数量，支持日期互换与前后推算 N 天。

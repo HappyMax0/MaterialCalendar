@@ -154,7 +154,7 @@ fun HolidaysScreen(
             },
         )
 
-        // Region Selector Row (4 Regions matching FluentCalendar)
+        // Region Selector Row (4 Regions)
         Row(
             modifier = Modifier
                 .fillMaxWidth()
