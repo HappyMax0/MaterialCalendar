@@ -25,6 +25,7 @@ import com.happymax.materialcalendar.data.model.UserPreferences
 import com.happymax.materialcalendar.data.preferences.PreferencesRepository
 import com.happymax.materialcalendar.data.sync.CalendarSyncRepository
 import com.happymax.materialcalendar.data.sync.CalendarSyncState
+import com.happymax.materialcalendar.widget.WidgetUpdater
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -251,7 +252,10 @@ class MaterialCalendarViewModel(application: Application) : AndroidViewModel(app
 
     // Settings Actions
     fun setDesignThemeStyle(style: DesignThemeStyle) {
-        viewModelScope.launch { prefsRepo.setDesignThemeStyle(style) }
+        viewModelScope.launch {
+            prefsRepo.setDesignThemeStyle(style)
+            WidgetUpdater.refreshAllWidgets(getApplication())
+        }
     }
 
     fun toggleDesignThemeStyle() {
@@ -264,15 +268,24 @@ class MaterialCalendarViewModel(application: Application) : AndroidViewModel(app
     }
 
     fun setColorThemeMode(mode: ColorThemeMode) {
-        viewModelScope.launch { prefsRepo.setColorThemeMode(mode) }
+        viewModelScope.launch {
+            prefsRepo.setColorThemeMode(mode)
+            WidgetUpdater.refreshAllWidgets(getApplication())
+        }
     }
 
     fun setUseDynamicColor(enabled: Boolean) {
-        viewModelScope.launch { prefsRepo.setUseDynamicColor(enabled) }
+        viewModelScope.launch {
+            prefsRepo.setUseDynamicColor(enabled)
+            WidgetUpdater.refreshAllWidgets(getApplication())
+        }
     }
 
     fun setAccentPreset(preset: MaterialAccentPreset) {
-        viewModelScope.launch { prefsRepo.setAccentPreset(preset) }
+        viewModelScope.launch {
+            prefsRepo.setAccentPreset(preset)
+            WidgetUpdater.refreshAllWidgets(getApplication())
+        }
     }
 
     fun setLanguage(language: AppLanguage) {
@@ -284,6 +297,7 @@ class MaterialCalendarViewModel(application: Application) : AndroidViewModel(app
                 LocaleListCompat.forLanguageTags(language.tag)
             }
             AppCompatDelegate.setApplicationLocales(locales)
+            WidgetUpdater.refreshAllWidgets(getApplication())
         }
     }
 
@@ -296,7 +310,10 @@ class MaterialCalendarViewModel(application: Application) : AndroidViewModel(app
     }
 
     fun setFirstDayOfWeek(option: FirstDayOfWeekOption) {
-        viewModelScope.launch { prefsRepo.setFirstDayOfWeek(option) }
+        viewModelScope.launch {
+            prefsRepo.setFirstDayOfWeek(option)
+            WidgetUpdater.refreshAllWidgets(getApplication())
+        }
     }
 
     fun setShowWeekNumbers(show: Boolean) {
@@ -310,6 +327,7 @@ class MaterialCalendarViewModel(application: Application) : AndroidViewModel(app
             if (_holidayPageYear.value != _displayedMonth.value.year) {
                 holidayRepo.ensureYearLoaded(region, _holidayPageYear.value)
             }
+            WidgetUpdater.refreshAllWidgets(getApplication())
         }
     }
 
@@ -376,6 +394,7 @@ class MaterialCalendarViewModel(application: Application) : AndroidViewModel(app
                 region = preferences.value.holidayRegion,
                 year = _displayedMonth.value.year,
             )
+            WidgetUpdater.refreshAllWidgets(getApplication())
             _statusMessage.value = confirmationMessage
         }
     }

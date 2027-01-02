@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_m3"
+    android:backgroundTint="#FFF3F3FA"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingBottom="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="2027年1月"
+                android:textColor="#FF191C20"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/widget_pill_bg"
+                android:backgroundTint="#FFD9E2FF"
+                android:paddingStart="8dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="3dp"
+                android:text="@string/widget_today_short"
+                android:textColor="#FF001944"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingBottom="4dp">
+
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="@string/week_sun" android:textColor="#FFD32F2F" android:textSize="10sp" android:textStyle="bold" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="@string/week_mon" android:textColor="#FF44474F" android:textSize="10sp" android:textStyle="bold" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="@string/week_tue" android:textColor="#FF44474F" android:textSize="10sp" android:textStyle="bold" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="@string/week_wed" android:textColor="#FF44474F" android:textSize="10sp" android:textStyle="bold" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="@string/week_thu" android:textColor="#FF44474F" android:textSize="10sp" android:textStyle="bold" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="@string/week_fri" android:textColor="#FF44474F" android:textSize="10sp" android:textStyle="bold" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="@string/week_sat" android:textColor="#FFD32F2F" android:textSize="10sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Representative preview row 1 with holiday & today badges -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="27\n十九" android:textColor="#6644474F" android:textSize="11sp" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="28\n二十" android:textColor="#6644474F" android:textSize="11sp" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="29\n廿一" android:textColor="#6644474F" android:textSize="11sp" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="30\n廿二" android:textColor="#6644474F" android:textSize="11sp" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="31\n廿三" android:textColor="#6644474F" android:textSize="11sp" />
+
+            <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="1\n元旦" android:textColor="#FF1A5CC8" android:textSize="11sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="top|end" android:background="@drawable/widget_badge_holiday_bg" android:paddingStart="2dp" android:paddingEnd="2dp" android:text="@string/widget_badge_holiday" android:textColor="#FFFFFFFF" android:textSize="7.5sp" android:textStyle="bold" />
+            </FrameLayout>
+
+            <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/widget_today_m3" android:backgroundTint="#FF1A5CC8">
+                <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="2\n廿五" android:textColor="#FFFFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="top|end" android:background="@drawable/widget_badge_holiday_bg" android:paddingStart="2dp" android:paddingEnd="2dp" android:text="@string/widget_badge_holiday" android:textColor="#FFFFFFFF" android:textSize="7.5sp" android:textStyle="bold" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- Representative preview row 2 with holiday & workday badges -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="3\n廿六" android:textColor="#FFD32F2F" android:textSize="11sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="top|end" android:background="@drawable/widget_badge_holiday_bg" android:paddingStart="2dp" android:paddingEnd="2dp" android:text="@string/widget_badge_holiday" android:textColor="#FFFFFFFF" android:textSize="7.5sp" android:textStyle="bold" />
+            </FrameLayout>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="4\n廿七" android:textColor="#FF191C20" android:textSize="11sp" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="5\n小寒" android:textColor="#FF1A5CC8" android:textSize="11sp" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="6\n廿九" android:textColor="#FF191C20" android:textSize="11sp" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="7\n三十" android:textColor="#FF191C20" android:textSize="11sp" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="8\n腊月" android:textColor="#FF191C20" android:textSize="11sp" />
+            <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="9\n初二" android:textColor="#FFD32F2F" android:textSize="11sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="top|end" android:background="@drawable/widget_badge_workday_bg" android:paddingStart="2dp" android:paddingEnd="2dp" android:text="@string/widget_badge_workday" android:textColor="#FFFFFFFF" android:textSize="7.5sp" android:textStyle="bold" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingTop="6dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/widget_badge_holiday_bg"
+                android:paddingStart="3dp"
+                android:paddingEnd="3dp"
+                android:text="@string/widget_badge_holiday"
+                android:textColor="#FFFFFFFF"
+                android:textSize="8sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="3dp"
+                android:layout_marginEnd="8dp"
+                android:text="@string/holiday_day_off"
+                android:textColor="#FF44474F"
+                android:textSize="9.5sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/widget_badge_workday_bg"
+                android:paddingStart="3dp"
+                android:paddingEnd="3dp"
+                android:text="@string/widget_badge_workday"
+                android:textColor="#FFFFFFFF"
+                android:textSize="8sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="3dp"
+                android:text="@string/widget_legend_workday"
+                android:textColor="#FF44474F"
+                android:textSize="9.5sp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

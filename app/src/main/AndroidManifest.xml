@@ -28,6 +28,7 @@
             android:name=".MainActivity"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode|density"
             android:exported="true"
+            android:launchMode="singleTop"
             android:resizeableActivity="true"
             android:theme="@style/Theme.MaterialCalendar"
             android:windowSoftInputMode="adjustResize">
@@ -36,6 +37,60 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Home Screen Widget 1: Monthly Calendar with Holiday (休) & Workday (班) badges -->
+        <receiver
+            android:name=".widget.CalendarAppWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_calendar_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="com.happymax.materialcalendar.widget.ACTION_PREV_MONTH" />
+                <action android:name="com.happymax.materialcalendar.widget.ACTION_NEXT_MONTH" />
+                <action android:name="com.happymax.materialcalendar.widget.ACTION_JUMP_TODAY" />
+                <action android:name="com.happymax.materialcalendar.widget.ACTION_CALENDAR_REFRESH" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_calendar_info" />
+        </receiver>
+
+        <!-- Home Screen Widget 2: Next Holiday Countdown -->
+        <receiver
+            android:name=".widget.HolidayCountdownWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_countdown_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="com.happymax.materialcalendar.widget.ACTION_COUNTDOWN_REFRESH" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_holiday_countdown_info" />
+        </receiver>
+
+        <!-- Home Screen Widget 3: Today's Chinese Almanac (老黄历) -->
+        <receiver
+            android:name=".widget.AlmanacWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_almanac_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="com.happymax.materialcalendar.widget.ACTION_ALMANAC_REFRESH" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_almanac_info" />
+        </receiver>
 
         <!-- Per-app language persistence on API < 33 -->
         <service

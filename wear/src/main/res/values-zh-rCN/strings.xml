@@ -43,7 +43,7 @@
     <string name="wear_region_china">中国大陆</string>
     <string name="wear_region_hk">香港特区</string>
     <string name="wear_region_mo">澳门特区</string>
-    <string name="wear_region_tw">中华民国</string>
+    <string name="wear_region_tw">台湾、澎湖、金门、马祖</string>
     <string name="wear_holidays_days_off">放假 %1$d 天</string>
     <string name="wear_holidays_makeup">补班 %1$d 天</string>
     <string name="wear_countdown_future">还有 %1$d 天</string>

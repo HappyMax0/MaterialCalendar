@@ -74,7 +74,7 @@
     <string name="region_china">Mainland China</string>
     <string name="region_hongkong">Hong Kong SAR</string>
     <string name="region_macau">Macao SAR</string>
-    <string name="region_taiwan">Republic of China</string>
+    <string name="region_taiwan">Taiwan, Penghu, Kinmen &amp; Matsu</string>
     <string name="holidays_off_days_label">Days off (%1$d)</string>
     <string name="holidays_work_days_label">Makeup workdays (%1$d)</string>
     <string name="holidays_countdown_future">In %1$d days</string>
@@ -165,4 +165,29 @@
     <string name="posture_expanded">Unfolded Large Screen</string>
     <string name="posture_book">Foldable Book Mode</string>
     <string name="posture_tabletop">Foldable Flex / Tabletop Mode</string>
+
+    <!-- Home Screen Widgets -->
+    <string name="widget_calendar_label">Monthly Calendar</string>
+    <string name="widget_calendar_description">Month grid with lunar dates, statutory holidays (Off) and makeup workdays (Work)</string>
+    <string name="widget_countdown_label">Next Holiday Countdown</string>
+    <string name="widget_countdown_description">Countdown to the next public holiday, makeup workdays and 24 solar terms</string>
+    <string name="widget_today_short">Now</string>
+    <string name="widget_badge_holiday">Off</string>
+    <string name="widget_badge_workday">Wk</string>
+    <string name="widget_legend_workday">Work</string>
+    <string name="widget_calendar_today_sub">Today %1$s · %2$s</string>
+    <string name="widget_region_hk_short">Hong Kong</string>
+    <string name="widget_region_mo_short">Macao</string>
+    <string name="widget_countdown_kicker">Next Holiday</string>
+    <string name="widget_countdown_in_holiday">%1$s · %2$dd left</string>
+    <string name="widget_countdown_in_prefix">In</string>
+    <string name="widget_countdown_days_unit">d</string>
+    <string name="widget_countdown_today_value">Today</string>
+    <string name="widget_countdown_makeup_summary">Work %1$s</string>
+    <string name="widget_countdown_empty">No upcoming holiday</string>
+    <string name="widget_countdown_next_term">Solar term · %1$s %2$s</string>
+    <string name="widget_countdown_following">Then · %1$s %2$s</string>
+    <string name="widget_almanac_label">Today\'s Almanac</string>
+    <string name="widget_almanac_description">Today\'s lunar date, GanZhi, auspicious (Yi) and avoid (Ji) items, and solar term</string>
+    <string name="widget_almanac_weekday_prefix"></string>
 </resources>

@@ -43,7 +43,7 @@
     <string name="wear_region_china">Mainland China</string>
     <string name="wear_region_hk">Hong Kong SAR</string>
     <string name="wear_region_mo">Macao SAR</string>
-    <string name="wear_region_tw">Republic of China</string>
+    <string name="wear_region_tw">Taiwan, Penghu, Kinmen &amp; Matsu</string>
     <string name="wear_holidays_days_off">%1$d days off</string>
     <string name="wear_holidays_makeup">%1$d makeup</string>
     <string name="wear_countdown_future">In %1$d d</string>

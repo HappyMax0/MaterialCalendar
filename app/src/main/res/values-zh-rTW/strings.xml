@@ -74,7 +74,7 @@
     <string name="region_china">中國大陸</string>
     <string name="region_hongkong">香港特別行政區</string>
     <string name="region_macau">澳門特別行政區</string>
-    <string name="region_taiwan">中華民國</string>
+    <string name="region_taiwan">台灣、澎湖、金門、馬祖</string>
     <string name="holidays_off_days_label">放假（%1$d天）</string>
     <string name="holidays_work_days_label">補班（%1$d天）</string>
     <string name="holidays_countdown_future">還有 %1$d 天</string>
@@ -165,4 +165,29 @@
     <string name="posture_expanded">展開大螢幕雙欄</string>
     <string name="posture_book">摺疊螢幕書本半折模式</string>
     <string name="posture_tabletop">摺疊螢幕懸停/立式互動模式</string>
+
+    <!-- Home Screen Widgets -->
+    <string name="widget_calendar_label">萬年曆月曆（放假/上班）</string>
+    <string name="widget_calendar_description">在桌面顯示月曆、農曆以及法定放假（休）與調休補班（班）標記</string>
+    <string name="widget_countdown_label">下個假期倒數</string>
+    <string name="widget_countdown_description">在桌面顯示距離下一個法定假期的倒數、補班提醒與二十四節氣</string>
+    <string name="widget_today_short">今</string>
+    <string name="widget_badge_holiday">休</string>
+    <string name="widget_badge_workday">班</string>
+    <string name="widget_legend_workday">上班</string>
+    <string name="widget_calendar_today_sub">今日 %1$s · %2$s年</string>
+    <string name="widget_region_hk_short">香港特區</string>
+    <string name="widget_region_mo_short">澳門特區</string>
+    <string name="widget_countdown_kicker">下個假期倒數</string>
+    <string name="widget_countdown_in_holiday">%1$s假期中 · 剩%2$d天</string>
+    <string name="widget_countdown_in_prefix">還有</string>
+    <string name="widget_countdown_days_unit">天</string>
+    <string name="widget_countdown_today_value">今日</string>
+    <string name="widget_countdown_makeup_summary">補班 %1$s</string>
+    <string name="widget_countdown_empty">暫無近期假期</string>
+    <string name="widget_countdown_next_term">下個節氣 · %1$s %2$s</string>
+    <string name="widget_countdown_following">再下次 · %1$s %2$s</string>
+    <string name="widget_almanac_label">今日老黃曆</string>
+    <string name="widget_almanac_description">在桌面顯示今日農曆、干支生肖、每日宜忌、十二建星與五行節氣</string>
+    <string name="widget_almanac_weekday_prefix">週</string>
 </resources>
